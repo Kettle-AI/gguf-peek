@@ -218,10 +218,6 @@ npm test
 
 Runs Node's own test runner. The tests write real GGUF headers to a temp folder (strings, numbers, booleans, arrays, a 3,000-word vocabulary and a tensor list), so there's no model to download. They check reading with a 64-byte buffer too, so values that cross a refill are covered.
 
-## Related
-
-[llama-server-node](https://github.com/Kettle-AI/llama-server-node) starts llama.cpp's server from Node.js. Read a model's context length with gguf-peek first, then start it with a context size that fits.
-
 ## Licence
 
 MIT. Made for [Kettle](https://github.com/Kettle-AI), local AI made easy.
