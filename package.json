@@ -1,0 +1,38 @@
+{
+  "name": "gguf-peek",
+  "version": "0.1.0",
+  "description": "Read a GGUF model's metadata and tensor list without loading the model.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./src/index.js"
+    }
+  },
+  "files": [
+    "src",
+    "index.d.ts"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "keywords": [
+    "gguf",
+    "llama.cpp",
+    "ggml",
+    "local-ai",
+    "llm",
+    "metadata"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kettle-AI/gguf-peek.git"
+  },
+  "homepage": "https://github.com/Kettle-AI/gguf-peek#readme",
+  "license": "MIT"
+}
